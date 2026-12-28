@@ -1,0 +1,92 @@
+[
+  {
+    "file": "voyager-1-from-earth.txt",
+    "description": "Voyager 1: distance, light-time and range-rate from Earth, daily",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:20.513Z",
+    "sha256": "7199ee5334cb61541d7c848c9534484d9c3bb8c527133d4d2e5a736ef720137d",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-31%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40399%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%271+d%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%276%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-2-from-earth.txt",
+    "description": "Voyager 2: distance, light-time and range-rate from Earth, daily",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:22.911Z",
+    "sha256": "c200fc3bcafc46d183fcdeb1a541b69e73375d75df82a005391737bf1da177a8",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-32%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40399%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%271+d%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%276%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-1-from-sun.txt",
+    "description": "Voyager 1: position and velocity from the Sun, every 10 days",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:24.970Z",
+    "sha256": "fe02e418a9d695c27baa43ea1cc519b6204630c84de394975f7edc0024f50561",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-31%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%4010%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%2710+d%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%273%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-2-from-sun.txt",
+    "description": "Voyager 2: position and velocity from the Sun, every 10 days",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:27.027Z",
+    "sha256": "6d90cebefc132e028067e41aaa81f08c9f0cce85f2918fbc6a087199762296b0",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-32%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%4010%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%2710+d%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%273%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "neptune-from-sun.txt",
+    "description": "Neptune: distance from the Sun, every 10 days (scale of the map)",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:28.919Z",
+    "sha256": "33e8630cd8116c658b4314ba9807dc2631b07f8315c8362ee3d6708ed6cb4232",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27899%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%4010%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%2710+d%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%276%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-1-constellation.txt",
+    "description": "Voyager 1: constellation as seen from Earth, every 10 days",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:30.657Z",
+    "sha256": "a807de54623531ea34817db0426b006db4db5f8685c1e80759e419b84e784c77",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-31%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%2710+d%27&QUANTITIES=%2729%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-2-constellation.txt",
+    "description": "Voyager 2: constellation as seen from Earth, every 10 days",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:32.388Z",
+    "sha256": "ac4ffa561af7c67a176a5a2c8473c9a6476c28986e3bd189f9b7ae93264e9346",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-32%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%2710+d%27&QUANTITIES=%2729%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-1-from-earth-au.txt",
+    "description": "Voyager 1: the first distances again in au, which fixes the length of the au in km",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:34.130Z",
+    "sha256": "29118ac769ef35028fccf06b35a1cfc4de64d9a365bd3138e5f5ac91900287d9",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-31%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40399%27&START_TIME=%272026-Nov-01%27&STOP_TIME=%272026-Nov-03%27&STEP_SIZE=%271+d%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27AU-D%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%276%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-1-check.txt",
+    "description": "Voyager 1: distances from Earth at times between the daily samples, for the tests",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:35.876Z",
+    "sha256": "a0d74f7caee8b4f65f0dd8384b9967d16fb31ecf5156e70638141c08f44eb184",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-31%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40399%27&START_TIME=%272026-Nov-03+11%3A43%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%271117+h%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%276%27&CSV_FORMAT=%27YES%27"
+  },
+  {
+    "file": "voyager-2-check.txt",
+    "description": "Voyager 2: distances from Earth at times between the daily samples, for the tests",
+    "source": "NASA/JPL Horizons API",
+    "apiVersion": "1.2",
+    "retrieved": "2026-12-28T11:13:37.607Z",
+    "sha256": "bd8727d94c1aee8d6f3b44da4beeb1a5334efee509a6ef5547ba93f5c6453f55",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&COMMAND=%27-32%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40399%27&START_TIME=%272026-Nov-03+11%3A43%27&STOP_TIME=%272030-Jan-01%27&STEP_SIZE=%271117+h%27&TIME_TYPE=%27UT%27&OUT_UNITS=%27KM-S%27&REF_PLANE=%27ECLIPTIC%27&VEC_TABLE=%276%27&CSV_FORMAT=%27YES%27"
+  }
+]

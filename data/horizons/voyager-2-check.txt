@@ -1,0 +1,216 @@
+*******************************************************************************
+ Revised: Aug 19, 2022   Voyager 2 Spacecraft (interplanetary) / (Sun)     -32
+                        http://www.jpl.nasa.gov/missions/voyager-2/
+
+ BACKGROUND
+   See the web-page above for information on the Voyager Mission
+
+ TIMELINE
+   1977-Aug-20  Launch from Kennedy Space Center @ 14:29 UTC
+   1978-Jun     Primary receiver failed, rest of mission on backup
+   1979-Jul-09  Jupiter closest-approach
+   1981-Aug-25  Saturn encounter
+   1986-Jan-24  First Uranus encounter
+   1987         Observes Supernova 1987A
+   1989-Aug-25  First Neptune encounter; begins trip outside solar system
+                 below ecliptic plane
+   1992-Jul-17  Last transponder tracking data
+   2007-Sep-05  Crosses solar system "bow shock" boundary
+   2012-Aug-13  Becomes longest operating spacecraft
+   2018-Nov-15  Crossed heliopause, entered interstellar space
+
+ SPACECRAFT TRAJECTORY:
+   This trajectory is composed of two merged sections:
+
+     #1) 1977-Aug-20 to 1989-Aug-29:
+          A patched conic mission-design type trajectory in which the conics 
+          were constructed to approximately match specific events (such 
+          satellite encounters), providing a rough accuracy. 
+
+     #2) 1989-Aug-29 to 2100-Jan-1 
+          Refit of tracking data spanning 1989-1992 (from Neptune encounter to 
+          the end of two-way coherent transponder data). Produced in 2022 by 
+          R. Jacobson (former Voyager navigation) using DE440 to generate a new
+          solution and long-term prediction. 
+
+   The reconstruction done in 2022 estimated:
+      - Epoch state vector
+      - Constant and stochastic non-gravitational accelerations 
+         (to account for the activity of three-axis attitude control system)
+      - Thermal radiation from RTG power sources
+      - Mismodelling of solar pressure  
+      - 24 impulsive maneuvers
+
+   Note there has been no new tracking data possible since 1992. This is a
+   different issue from on-board telemetry, which continued beyond that date. 
+   DSS-43 (Canberra) is the only DSN site still equipped to communicate with
+   Voyager 2.
+
+   The 2022 update refit the existing old tracking data using modern approaches
+   and standards to allow consistent extrapolation to 2100.
+
+   Formal predicted geocentric pointing uncertainty on 2030-Jan-1:
+     RA +/- 4.718 arcseconds, DEC +/- 3.715 arcseconds
+
+   This uncertainty is consistent with the new solution's difference with 
+   the M05016 prediction made in 1990. 
+ 
+   Tracking data used in 2022 solution:
+     Points Type       First point            Last point       residual rms
+        170   F2   31-Aug-1989 12:57:30  17-Jul-1992 20:17:00  0.137 mm/s
+       1098   F3   30-Aug-1989 01:13:30  30-Oct-1992 18:05:00  0.120 mm/s
+         67  SRA   31-Aug-1989 12:50:01  21-Jul-1991 19:38:58  229 m
+*******************************************************************************
+
+Calling TDBMUT with LBND,LMJD= 0.846978180000000E+09  0.613474881944444E+05
+Calling TDBMUT with LBND,LMJD= 0.850999380000000E+09  0.613940298611111E+05
+Calling TDBMUT with LBND,LMJD= 0.855020580000000E+09  0.614405715277778E+05
+Calling TDBMUT with LBND,LMJD= 0.859041780000000E+09  0.614871131944444E+05
+Calling TDBMUT with LBND,LMJD= 0.863062980000000E+09  0.615336548611111E+05
+Calling TDBMUT with LBND,LMJD= 0.867084180000000E+09  0.615801965277778E+05
+Calling TDBMUT with LBND,LMJD= 0.871105380000000E+09  0.616267381944444E+05
+Calling TDBMUT with LBND,LMJD= 0.875126580000000E+09  0.616732798611111E+05
+Calling TDBMUT with LBND,LMJD= 0.879147780000000E+09  0.617198215277778E+05
+Calling TDBMUT with LBND,LMJD= 0.883168980000000E+09  0.617663631944444E+05
+Calling TDBMUT with LBND,LMJD= 0.887190180000000E+09  0.618129048611111E+05
+Calling TDBMUT with LBND,LMJD= 0.891211380000000E+09  0.618594465277778E+05
+Calling TDBMUT with LBND,LMJD= 0.895232580000000E+09  0.619059881944444E+05
+Calling TDBMUT with LBND,LMJD= 0.899253780000000E+09  0.619525298611111E+05
+Calling TDBMUT with LBND,LMJD= 0.903274980000000E+09  0.619990715277778E+05
+Calling TDBMUT with LBND,LMJD= 0.907296180000000E+09  0.620456131944444E+05
+Calling TDBMUT with LBND,LMJD= 0.911317380000000E+09  0.620921548611111E+05
+Calling TDBMUT with LBND,LMJD= 0.915338580000000E+09  0.621386965277778E+05
+Calling TDBMUT with LBND,LMJD= 0.919359780000000E+09  0.621852381944444E+05
+Calling TDBMUT with LBND,LMJD= 0.923380980000000E+09  0.622317798611111E+05
+Calling TDBMUT with LBND,LMJD= 0.927402180000000E+09  0.622783215277778E+05
+Calling TDBMUT with LBND,LMJD= 0.931423380000000E+09  0.623248631944444E+05
+Calling TDBMUT with LBND,LMJD= 0.935444580000000E+09  0.623714048611111E+05
+Calling TDBMUT with LBND,LMJD= 0.939465780000000E+09  0.624179465277778E+05
+Calling TDBMUT with LBND,LMJD= 0.943486980000000E+09  0.624644881944444E+05
+
+*******************************************************************************
+Ephemeris / API_USER Mon Dec 28 03:13:37 2026 Pasadena, USA      / Horizons
+*******************************************************************************
+Target body name: Voyager 2 (spacecraft) (-32)    {source: Voyager_2_ST+refit2022_m}
+Center body name: Earth (399)                     {source: Voyager_2_ST+refit2022_m}
+Center-site name: BODY CENTER
+*******************************************************************************
+Start time      : A.D. 2026-Nov-03 11:43:00.0000 UT 
+Stop  time      : A.D. 2030-Jan-01 00:00:00.0000 UT 
+Step-size       : 67020 minutes
+*******************************************************************************
+Center geodetic : 0.0, 0.0, 0.0                   {E-lon(deg),Lat(deg),Alt(km)}
+Center cylindric: 0.0, 0.0, 0.0                   {E-lon(deg),Dxy(km),Dz(km)}
+Center radii    : 6378.137, 6378.137, 6356.752 km {Equator_a, b, pole_c}
+Output units    : KM-S
+Calendar mode   : Mixed Julian/Gregorian
+Output type     : GEOMETRIC cartesian states
+Output format   : 6 (LT, range, and range-rate)
+EOP file        : eop.261225.p270323
+EOP coverage    : DATA-BASED 1962-JAN-20 TO 2026-DEC-25. PREDICTS-> 2027-MAR-22
+Reference frame : Ecliptic of J2000.0
+*******************************************************************************
+            JDUT ,            Calendar Date (UT ),                     LT,                     RG,                     RR,
+**************************************************************************************************************************
+$$SOE
+2461347.988194444, A.D. 2026-Nov-03 11:43:00.0000,  7.217844127879095E+04,  2.163855232557740E+10,  3.695621654847258E+01,
+2461394.529861111, A.D. 2026-Dec-20 00:43:00.0000,  7.260070125391409E+04,  2.176514268143459E+10,  2.412707136189493E+01,
+2461441.071527778, A.D. 2027-Feb-04 13:43:00.0000,  7.279933159616039E+04,  2.182469055996998E+10,  5.523546755565659E+00,
+2461487.613194444, A.D. 2027-Mar-23 02:43:00.0000,  7.277745478316789E+04,  2.181813205642976E+10, -6.873146228462885E+00,
+2461534.154861111, A.D. 2027-May-08 15:43:00.0000,  7.267672513186412E+04,  2.178793406667192E+10, -5.732308928287017E+00,
+2461580.696527778, A.D. 2027-Jun-24 04:43:00.0000,  7.267939653040396E+04,  2.178873493180647E+10,  7.625869068946561E+00,
+2461627.238194444, A.D. 2027-Aug-09 17:43:00.0000,  7.290092573445661E+04,  2.185514771640820E+10,  2.527417810226537E+01,
+2461673.779861111, A.D. 2027-Sep-25 06:43:00.0000,  7.333081122575625E+04,  2.198402414450346E+10,  3.709360662690234E+01,
+2461720.321527778, A.D. 2027-Nov-10 19:43:00.0000,  7.383589579134063E+04,  2.213544468791786E+10,  3.573703872160457E+01,
+2461766.863194444, A.D. 2027-Dec-27 08:43:00.0000,  7.423019522334317E+04,  2.225365268382591E+10,  2.140412392610066E+01,
+2461813.404861111, A.D. 2028-Feb-11 21:43:00.0000,  7.439149291914736E+04,  2.230200851652078E+10,  3.032612301886906E+00,
+2461859.946527778, A.D. 2028-Mar-29 10:43:00.0000,  7.434706302795463E+04,  2.228868877023144E+10, -7.583844091794731E+00,
+2461906.488194444, A.D. 2028-May-14 23:43:00.0000,  7.425174343722823E+04,  2.226011267583202E+10, -4.299905184085487E+00,
+2461953.029861111, A.D. 2028-Jun-30 12:43:00.0000,  7.428320285904396E+04,  2.226954397322541E+10,  1.028649456615976E+01,
+2461999.571527778, A.D. 2028-Aug-16 01:43:00.0000,  7.454002021021921E+04,  2.234653587819129E+10,  2.761908317219538E+01,
+2462046.113194444, A.D. 2028-Oct-01 14:43:00.0000,  7.499154261432475E+04,  2.248189888956016E+10,  3.776622003387241E+01,
+2462092.654861111, A.D. 2028-Nov-17 03:43:00.0000,  7.549090921318237E+04,  2.263160522967479E+10,  3.424431164037027E+01,
+2462139.196527778, A.D. 2029-Jan-02 16:43:00.0000,  7.585438228323676E+04,  2.274057171476320E+10,  1.858233668493408E+01,
+2462185.738194444, A.D. 2029-Feb-18 05:43:00.0000,  7.597922232687146E+04,  2.277799781830127E+10,  7.129645565814945E-01,
+2462232.279861111, A.D. 2029-Apr-05 18:43:00.0000,  7.591603314041687E+04,  2.275905417677504E+10, -7.935043236948194E+00,
+2462278.821527778, A.D. 2029-May-22 07:43:00.0000,  7.583020225165198E+04,  2.273332272365988E+10, -2.603024875118678E+00,
+2462325.363194444, A.D. 2029-Jul-07 20:43:00.0000,  7.589260698370164E+04,  2.275203119167188E+10,  1.296287049119168E+01,
+2462371.904861111, A.D. 2029-Aug-23 09:43:00.0000,  7.618382094739858E+04,  2.283933494165251E+10,  2.979043842837934E+01,
+2462418.446527778, A.D. 2029-Oct-08 22:43:00.0000,  7.665332252781284E+04,  2.298008797447978E+10,  3.813665375165454E+01,
+2462464.988194444, A.D. 2029-Nov-24 11:43:00.0000,  7.714258799234312E+04,  2.312676607070582E+10,  3.244156996010274E+01,
+$$EOE
+**************************************************************************************************************************
+ 
+TIME
+
+ Times PRIOR to 1962 are UT1, a mean-solar time closely related to the
+prior but now-deprecated GMT. Times AFTER 1962 are in UTC, the current
+civil or "wall-clock" atomic time-scale. UTC is kept within 0.9 seconds
+of UT1 using integer leap-seconds for 1972 and later years.
+
+  Conversion from the internal Barycentric Dynamical Time (TDB) of solar
+system dynamics to the discontinuous civil UT time-scale has not been
+determined for UTC times after the next July or January 1st. Therefore,
+the last known leap-second is used as a constant over future intervals,
+a condition noted here as "UT~".
+
+  Future but as yet undetermined leap-seconds can be expected to change
+time-tags in the "UT~" interval and, in general, the UT scale may not be
+suitable for purposes that assume time-tag continuity in the ephemeris.
+Output in continuous TDB and TT timescales may instead be requested,
+though these are not linked to Earth's rotation.
+
+  Time-tags refer to the UT time-scale conversion from TDB on Earth
+regardless of observer location within the solar system, although clock
+rates may differ due to the local gravity field and no analog to "UT"
+may be defined for that location.
+ 
+CALENDAR SYSTEM
+
+  Mixed calendar mode was active such that calendar dates after AD 1582-Oct-15
+(if any) are in the modern Gregorian system. Dates prior to 1582-Oct-5 (if any)
+are in the Julian calendar system, which is automatically extended for dates
+prior to its adoption on 45-Jan-1 BC.  The Julian calendar is useful for
+matching historical dates. The Gregorian calendar more accurately corresponds
+to the Earth's orbital motion and seasons. A "Gregorian-only" calendar mode is
+available if such physical events are the primary interest.
+
+REFERENCE FRAME AND COORDINATES
+
+  Ecliptic at the standard reference epoch
+
+    Reference epoch: J2000.0
+    X-Y plane: adopted Earth orbital plane at the reference epoch
+               Note: IAU76 obliquity of 84381.448 arcseconds wrt ICRF X-Y plane
+    X-axis   : ICRF
+    Z-axis   : perpendicular to the X-Y plane in the directional (+ or -) sense
+               of Earth's north pole at the reference epoch.
+
+  Symbol meaning:
+
+    JDUT     Julian Day Number, Universal Time
+      LT     One-way down-leg Newtonian light-time (sec)
+      RG     Range; distance from coordinate center (km)
+      RR     Range-rate; radial velocity wrt coord. center (km/sec)
+
+ABERRATIONS AND CORRECTIONS
+
+ Geometric state vectors have NO corrections or aberrations applied.
+
+Computations by ...
+
+    Solar System Dynamics Group, Horizons On-Line Ephemeris System
+    4800 Oak Grove Drive, Jet Propulsion Laboratory
+    Pasadena, CA  91109   USA
+
+    General site: https://ssd.jpl.nasa.gov/
+    Mailing list: https://ssd.jpl.nasa.gov/email_list.html
+    System news : https://ssd.jpl.nasa.gov/horizons/news.html
+    User Guide  : https://ssd.jpl.nasa.gov/horizons/manual.html
+    Connect     : browser        https://ssd.jpl.nasa.gov/horizons/app.html#/x
+                  API            https://ssd-api.jpl.nasa.gov/doc/horizons.html
+                  command-line   telnet ssd.jpl.nasa.gov 6775
+                  e-mail/batch   https://ssd.jpl.nasa.gov/ftp/ssd/horizons_batch.txt
+                  scripts        https://ssd.jpl.nasa.gov/ftp/ssd/SCRIPTS
+    Inquiries   : Jon.D.Giorgini@jpl.nasa.gov
+*******************************************************************************
